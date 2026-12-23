@@ -1,0 +1,221 @@
+{
+  "image": {
+    "filename": "RSA_I_811_Zechzettel_2_1584-A_266-276_crop_8.png",
+    "width": 1971,
+    "height": 1202
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        746.4253540039062,
+        767.9814453125,
+        1802.42529296875,
+        721.9814453125,
+        1807,
+        827,
+        751.0000610351562,
+        873
+      ],
+      "text": "antwurttett 1584 den 15 tag septtember",
+      "text_clean": "antwurttett 1584 den 15 tag septtember",
+      "inline_tags": {},
+      "region": "det_00004",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00002",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        162.999755859375,
+        111.99999237060547,
+        1849.5411376953125,
+        74.98809814453125,
+        1858.9998779296875,
+        506,
+        172.45849609375,
+        543.0119018554688
+      ],
+      "notes": "[Ungewöhnlich eckige, kleine, sorgfältige Hand, etwas wellige Zeilen; eigenwillige Sprachformen, wohl eigenhändig:]",
+      "lines": [
+        "det_00006",
+        "det_00007",
+        "det_00008",
+        "det_00005"
+      ],
+      "taxonomy": [
+        "angular",
+        "balanced",
+        "irregular-lines",
+        "nonstandard-language",
+        "small",
+        "unusual"
+      ]
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        702.7640380859375,
+        676.0086059570312,
+        1815.9998779296875,
+        634.9999389648438,
+        1820.2359619140625,
+        749.9912719726562,
+        707.0001220703125,
+        790.9999389648438
+      ],
+      "text": "willig vndertenig gehorsame burger Jber",
+      "text_clean": "willig vndertenig gehorsame burger Jber",
+      "inline_tags": {},
+      "region": "det_00004",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00004",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        689.1102905273438,
+        665.076416015625,
+        1827.1103515625,
+        619.076416015625,
+        1836,
+        839,
+        697.9999389648438,
+        885
+      ],
+      "notes": "[Ungewöhnlich eckige, kleine, sorgfältige Hand, etwas wellige Zeilen; eigenwillige Sprachformen, wohl eigenhändig:]",
+      "lines": [
+        "det_00003",
+        "det_00001"
+      ],
+      "taxonomy": [
+        "angular",
+        "balanced",
+        "irregular-lines",
+        "nonstandard-language",
+        "small",
+        "unusual"
+      ]
+    },
+    {
+      "id": "det_00005",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        220.9346923828125,
+        403.00164794921875,
+        1505,
+        371,
+        1508.0654296875,
+        493.99835205078125,
+        224.0001220703125,
+        526
+      ],
+      "text": "gewesen auch martty toma weber auch sein weib",
+      "text_clean": "gewesen auch martty toma weber auch sein weib",
+      "inline_tags": {},
+      "region": "det_00002",
+      "region_line_order": 3
+    },
+    {
+      "id": "det_00006",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        190.9083251953125,
+        123.00133514404297,
+        1843.0001220703125,
+        99,
+        1845.0921630859375,
+        242.9986572265625,
+        193.0003662109375,
+        267
+      ],
+      "text": "Eerenn fester weiser Her Hab bey Eier Eren fest Erlobenus",
+      "text_clean": "Eerenn fester weiser Her Hab bey Eier Eren fest Erlobenus",
+      "inline_tags": {},
+      "region": "det_00002",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00007",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        214.0003662109375,
+        237.00003051757812,
+        1845.9976806640625,
+        207.85720825195312,
+        1848.0157470703125,
+        320.8747253417969,
+        216.0184326171875,
+        350.0175476074219
+      ],
+      "text": "petten genn friberg auf den 14 auch 15 tag septtember Jch Jerg",
+      "text_clean": "petten genn friberg auf den 14 auch 15 tag septtember Jch Jerg",
+      "inline_tags": {},
+      "region": "det_00002",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00008",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        255.3077392578125,
+        310.0153503417969,
+        1828.9998779296875,
+        274.9999694824219,
+        1831.6917724609375,
+        395.9845886230469,
+        257.9996337890625,
+        430.9999694824219
+      ],
+      "text": "lucz maller mein weib vnd 4 kinder Jst auch mitt mier",
+      "text_clean": "lucz maller mein weib vnd 4 kinder Jst auch mitt mier",
+      "inline_tags": {},
+      "region": "det_00002",
+      "region_line_order": 2
+    }
+  ],
+  "document": [
+    "RSA I 811 Zechzettel 2 1584.html",
+    "15.10.1584 Lucz___226"
+  ],
+  "reverse": {
+    "text": [
+      "[Von Kanzleihand:]",
+      "+ 1584 +",
+      "Georg Lucz v<em>ergonst</em>",
+      "fridberg",
+      "adj 15 october"
+    ],
+    "text_clean": [
+      "[Von Kanzleihand:]",
+      "+ 1584 +",
+      "Georg Lucz vergonst",
+      "fridberg",
+      "adj 15 october"
+    ],
+    "inline_tags": [
+      {},
+      {},
+      {
+        "em": [
+          [
+            12,
+            19
+          ]
+        ]
+      },
+      {},
+      {}
+    ]
+  }
+}

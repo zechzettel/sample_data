@@ -1,0 +1,192 @@
+{
+  "image": {
+    "filename": "RSA_I_814_Zechzettel_2_1591_01-09_crop_9.png",
+    "width": 1137,
+    "height": 1771
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        159.05230712890625,
+        158.9749755859375,
+        987,
+        166.00003051757812,
+        985.9476928710938,
+        290.0250244140625,
+        157.99998474121094,
+        282.9999694824219
+      ],
+      "text": "Michel schwanberger",
+      "text_clean": "Michel schwanberger",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 0,
+      "named_entities": {
+        "PER": [
+          [
+            0,
+            19
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        180.0714111328125,
+        255.99447631835938,
+        854,
+        260.0000305175781,
+        853.191650390625,
+        396.0011901855469,
+        179.26304626464844,
+        391.9956359863281
+      ],
+      "text": "vnf sein Hausfro",
+      "text_clean": "vnf sein Hausfro",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 1,
+      "named_entities": {}
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        175.00018310546875,
+        364.9999694824219,
+        806.0001220703125,
+        358.9999694824219,
+        807.3505249023438,
+        501.0156555175781,
+        176.3505859375,
+        507.0156555175781
+      ],
+      "text": "Jerg kügellin",
+      "text_clean": "Jerg kügellin",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 2,
+      "named_entities": {
+        "PER": [
+          [
+            0,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        154.25225830078125,
+        494.25469970703125,
+        904.0000610351562,
+        478,
+        906.7479858398438,
+        604.7453002929688,
+        157.00018310546875,
+        621
+      ],
+      "text": "vnd sein hausfro",
+      "text_clean": "vnd sein hausfro",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 3,
+      "named_entities": {}
+    },
+    {
+      "id": "det_00005",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        142.69696044921875,
+        592.128662109375,
+        915.9999389648438,
+        569,
+        920.3030395507812,
+        712.871337890625,
+        147.00006103515625,
+        736
+      ],
+      "text": "Hans gasner vnd",
+      "text_clean": "Hans gasner vnd",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 4,
+      "named_entities": {
+        "PER": [
+          [
+            0,
+            11
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00006",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        143.21389770507812,
+        720.6765747070312,
+        817,
+        703.0000610351562,
+        820.7862548828125,
+        847.3235473632812,
+        147.00015258789062,
+        865.0000610351562
+      ],
+      "text": "sein Hausfrow",
+      "text_clean": "sein Hausfrow",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 5,
+      "named_entities": {}
+    },
+    {
+      "id": "det_00007",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        128,
+        143,
+        1001,
+        143,
+        1001,
+        897,
+        128,
+        897
+      ],
+      "notes": "[Nicht sehr geläufige Hand:]",
+      "lines": [
+        "det_00001",
+        "det_00002",
+        "det_00003",
+        "det_00004",
+        "det_00005",
+        "det_00006"
+      ],
+      "taxonomy": [
+        "untrained"
+      ]
+    }
+  ],
+  "document": [
+    "RSA I 814 Zechzettel 2 1591.html",
+    "00.00.1591 Schwanberger___2"
+  ],
+  "reverse": {
+    "text": [],
+    "text_clean": [],
+    "inline_tags": []
+  }
+}

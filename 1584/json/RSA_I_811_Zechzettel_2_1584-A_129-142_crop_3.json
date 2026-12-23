@@ -1,0 +1,142 @@
+{
+  "image": {
+    "filename": "RSA_I_811_Zechzettel_2_1584-A_129-142_crop_3.png",
+    "width": 2518,
+    "height": 1060
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        364,
+        164.99998474121094,
+        2490.67626953125,
+        134.99041748046875,
+        2498,
+        653.9999389648438,
+        371.32373046875,
+        684.009521484375
+      ],
+      "notes": "[Sehr breite Feder, bemühte, klecksende Hand; wohl eigenhändig:]",
+      "lines": [
+        "det_00003",
+        "det_00002",
+        "det_00004"
+      ],
+      "taxonomy": [
+        "blotchy",
+        "broad-pen",
+        "slow-labored"
+      ]
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        398.42315673828125,
+        334.99310302734375,
+        2299.423583984375,
+        303.99310302734375,
+        2302.000244140625,
+        462.00006103515625,
+        400.99981689453125,
+        493.00006103515625
+      ],
+      "text": "sennd zu bergen gewest hannd ver",
+      "text_clean": "sennd zu bergen gewest hannd ver",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        393.87744140625,
+        178.98880004882812,
+        2348.877197265625,
+        153.98880004882812,
+        2351,
+        320,
+        396.000244140625,
+        345
+      ],
+      "text": "asem wigkh vnnd seinn hausfrau.",
+      "text_clean": "asem wigkh vnnd seinn hausfrau.",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        386.999755859375,
+        465,
+        2479.765869140625,
+        431.9879150390625,
+        2482.999755859375,
+        637,
+        390.233642578125,
+        670.0120849609375
+      ],
+      "text": "gunst von hern burger maister genumen",
+      "text_clean": "gunst von hern burger maister genumen",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 2
+    }
+  ],
+  "document": [
+    "RSA I 811 Zechzettel 2 1584.html",
+    "23.09.1584 Wigkh___155"
+  ],
+  "reverse": {
+    "text": [
+      "[Auf der Rückseite:]",
+      "+ 1584 +",
+      "Asum wickh v<em>ergonst</em>",
+      "bergen",
+      "adj 23 sept<em>em</em>b<sup>er</sup>"
+    ],
+    "text_clean": [
+      "[Auf der Rückseite:]",
+      "+ 1584 +",
+      "Asum wickh vergonst",
+      "bergen",
+      "adj 23 september"
+    ],
+    "inline_tags": [
+      {},
+      {},
+      {
+        "em": [
+          [
+            12,
+            19
+          ]
+        ]
+      },
+      {},
+      {
+        "em": [
+          [
+            11,
+            13
+          ]
+        ],
+        "sup": [
+          [
+            14,
+            16
+          ]
+        ]
+      }
+    ]
+  }
+}

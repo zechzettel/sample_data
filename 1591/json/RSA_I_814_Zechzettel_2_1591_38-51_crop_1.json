@@ -1,0 +1,277 @@
+{
+  "image": {
+    "filename": "RSA_I_814_Zechzettel_2_1591_38-51_crop_1.png",
+    "width": 2015,
+    "height": 1295
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        201,
+        87,
+        1771,
+        87,
+        1771,
+        242,
+        201,
+        242
+      ],
+      "text": "Verzaichnus der perschonen so auf vergunst des",
+      "text_clean": "Verzaichnus der perschonen so auf vergunst des",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 0,
+      "named_entities": {}
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        202.7034912109375,
+        242.00071716308594,
+        1888.7034912109375,
+        238.000732421875,
+        1889.0001220703125,
+        363,
+        203.0001220703125,
+        367
+      ],
+      "text": "hernn burgermayster mychel mayr. denn 17 december",
+      "text_clean": "hernn burgermayster mychel mayr. denn 17 december",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 1,
+      "named_entities": {
+        "PER": [
+          [
+            20,
+            31
+          ]
+        ],
+        "DATE": [
+          [
+            38,
+            49
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        190.0001220703125,
+        373.0000305175781,
+        1321.8511962890625,
+        354.9864807128906,
+        1324,
+        490.0000305175781,
+        192.14892578125,
+        508.0135803222656
+      ],
+      "text": "zu oberhausen gewosen syntt",
+      "text_clean": "zu oberhausen gewosen syntt",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 2,
+      "named_entities": {
+        "LOC": [
+          [
+            3,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        207,
+        599,
+        979,
+        599,
+        979,
+        734,
+        207,
+        734
+      ],
+      "text": "Jerg hengemyler",
+      "text_clean": "Jerg hengemyler",
+      "inline_tags": {},
+      "region": "det_00008",
+      "region_line_order": 0,
+      "named_entities": {
+        "PER": [
+          [
+            0,
+            15
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00005",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        183.61956787109375,
+        733.0036010742188,
+        909.0000610351562,
+        725.9999389648438,
+        910.3806762695312,
+        868.9962768554688,
+        185.00018310546875,
+        875.9999389648438
+      ],
+      "text": "Dauitt preyss",
+      "text_clean": "Dauitt preyss",
+      "inline_tags": {},
+      "region": "det_00008",
+      "region_line_order": 1,
+      "named_entities": {
+        "PER": [
+          [
+            0,
+            13
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00006",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        178.0986328125,
+        872.9986572265625,
+        959.0986328125,
+        861.9986572265625,
+        961,
+        997,
+        180,
+        1008
+      ],
+      "text": "des fenderychs fraw",
+      "text_clean": "des fenderychs fraw",
+      "inline_tags": {},
+      "region": "det_00008",
+      "region_line_order": 2,
+      "named_entities": {}
+    },
+    {
+      "id": "det_00007",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        173.5216064453125,
+        72.99249267578125,
+        1909.0001220703125,
+        75,
+        1908.4783935546875,
+        526.0075073242188,
+        172.99989318847656,
+        524
+      ],
+      "notes": "[Professionelle Hand, dünne Feder:]",
+      "lines": [
+        "det_00001",
+        "det_00002",
+        "det_00003"
+      ],
+      "taxonomy": [
+        "professional",
+        "thin-pen"
+      ]
+    },
+    {
+      "id": "det_00008",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        158,
+        582,
+        997,
+        582,
+        997,
+        1026,
+        158,
+        1026
+      ],
+      "notes": "[Professionelle Hand, dünne Feder:]",
+      "lines": [
+        "det_00004",
+        "det_00005",
+        "det_00006"
+      ],
+      "taxonomy": [
+        "professional",
+        "thin-pen"
+      ]
+    }
+  ],
+  "document": [
+    "RSA I 814 Zechzettel 2 1591.html",
+    "17.12.1531 Hengemyler___48"
+  ],
+  "reverse": {
+    "text": [
+      "[Auf der Rückseite:]",
+      "1591",
+      "adj 17. decemb<em>er</em>",
+      "Oberhaussen"
+    ],
+    "text_clean": [
+      "[Auf der Rückseite:]",
+      "1591",
+      "adj 17. december",
+      "Oberhaussen"
+    ],
+    "inline_tags": [
+      {},
+      {},
+      {
+        "em": [
+          [
+            14,
+            16
+          ]
+        ]
+      },
+      {}
+    ],
+    "named_entities": [
+      {},
+      {
+        "DATE": [
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "DATE": [
+          [
+            0,
+            16
+          ]
+        ]
+      },
+      {
+        "LOC": [
+          [
+            0,
+            11
+          ]
+        ]
+      }
+    ]
+  }
+}

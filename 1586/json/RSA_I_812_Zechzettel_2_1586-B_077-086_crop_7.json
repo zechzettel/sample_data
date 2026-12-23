@@ -1,0 +1,123 @@
+{
+  "image": {
+    "filename": "RSA_I_812_Zechzettel_2_1586-B_077-086_crop_7.png",
+    "width": 1746,
+    "height": 610
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        253.13427734375,
+        91.00433349609375,
+        1453,
+        85,
+        1453.86572265625,
+        257.99566650390625,
+        254,
+        264
+      ],
+      "text": "wirt lenhart fischer zu pefa",
+      "text_clean": "wirt lenhart fischer zu pefa",
+      "inline_tags": {},
+      "region": "det_00003",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        198.0001220703125,
+        236.9986572265625,
+        1619,
+        239,
+        1618.7984619140625,
+        382.0010986328125,
+        197.79864501953125,
+        379.999755859375
+      ],
+      "text": "Jch Sebasti mair Kirch Sechfler",
+      "text_clean": "Jch Sebasti mair Kirch Sechfler",
+      "inline_tags": {},
+      "region": "det_00003",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00003",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        191,
+        76,
+        1629,
+        76,
+        1629,
+        389,
+        191,
+        389
+      ],
+      "notes": "[Versierte, sehr flüchtige, schwer lesbare Hand; eigenhändig?:]",
+      "lines": [
+        "det_00001",
+        "det_00002"
+      ],
+      "taxonomy": [
+        "fast-labored",
+        "hard-to-read",
+        "skilled"
+      ]
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        245.4434814453125,
+        373.99786376953125,
+        1264.443603515625,
+        377.997802734375,
+        1264.0001220703125,
+        491,
+        244.9999542236328,
+        487.00006103515625
+      ],
+      "text": "adj 19 feber 1586 vergunth gen pferscha",
+      "text_clean": "adj 19 feber 1586 vergunth gen pferscha",
+      "inline_tags": {},
+      "region": "det_00005",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00005",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        242,
+        368.0000305175781,
+        1267,
+        375.0000305175781,
+        1266.1531982421875,
+        499.0010681152344,
+        241.15318298339844,
+        492.0010681152344
+      ],
+      "notes": "[Michel Mairs Hand:]",
+      "lines": [
+        "det_00004"
+      ],
+      "taxonomy": []
+    }
+  ],
+  "document": [
+    "RSA I 812 Zechzettel 2 1586.html",
+    "19.02.1586 Fischer___47"
+  ],
+  "reverse": {
+    "text": [],
+    "text_clean": [],
+    "inline_tags": []
+  }
+}

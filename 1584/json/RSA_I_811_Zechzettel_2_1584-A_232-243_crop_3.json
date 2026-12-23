@@ -1,0 +1,194 @@
+{
+  "image": {
+    "filename": "RSA_I_811_Zechzettel_2_1584-A_232-243_crop_3.png",
+    "width": 2491,
+    "height": 1268
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        387.090576171875,
+        244.99993896484375,
+        2441.090576171875,
+        243,
+        2442,
+        1177,
+        388,
+        1179
+      ],
+      "notes": "[Geläufige, große, schleifenreiche Hand, etwas unausgeglichen, blasse Tinte; eigenhändig?:]",
+      "lines": [
+        "det_00004",
+        "det_00003",
+        "det_00002",
+        "det_00005",
+        "det_00007",
+        "det_00006"
+      ],
+      "taxonomy": [
+        "fluent",
+        "imbalanced",
+        "large",
+        "low-contrast",
+        "ornate"
+      ]
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        598.66064453125,
+        555.9959716796875,
+        2309,
+        576,
+        2307.33935546875,
+        718.0040283203125,
+        596.9999389648438,
+        698
+      ],
+      "text": "schmidts haus gewessen. Vnd da mit zwein",
+      "text_clean": "schmidts haus gewessen. Vnd da mit zwein",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 2
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        573,
+        436,
+        2304,
+        481.00006103515625,
+        2300.5947265625,
+        611.989501953125,
+        569.5947875976562,
+        566.9894409179688
+      ],
+      "text": "Wolff Schieggen. Zue Pferschen in des Messers",
+      "text_clean": "Wolff Schieggen. Zue Pferschen in des Messers",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        505.00048828125,
+        263.9754638671875,
+        2302,
+        308,
+        2296.92822265625,
+        515.022705078125,
+        499.9287414550781,
+        470.9981689453125
+      ],
+      "text": "Jtem sein die mit burger. Von Augspurg bey dem",
+      "text_clean": "Jtem sein die mit burger. Von Augspurg bey dem",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00005",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        519.0712890625,
+        670.9938354492188,
+        2345.07080078125,
+        682.9938354492188,
+        2343.99951171875,
+        845.9999389648438,
+        517.9998779296875,
+        833.9999389648438
+      ],
+      "text": "Anderin. Ainen drunckh gethan. Doch durch",
+      "text_clean": "Anderin. Ainen drunckh gethan. Doch durch",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 3
+    },
+    {
+      "id": "det_00006",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        522,
+        941,
+        2405.43994140625,
+        945.0009765625,
+        2405.000244140625,
+        1152,
+        521.560302734375,
+        1147.9990234375
+      ],
+      "text": "duech khartter . Vnd hanß Sigell Ziegler.",
+      "text_clean": "duech khartter . Vnd hanß Sigell Ziegler.",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 5
+    },
+    {
+      "id": "det_00007",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        497.907958984375,
+        811.99951171875,
+        2431.907958984375,
+        810.99951171875,
+        2432,
+        989,
+        498,
+        990
+      ],
+      "text": "Ettlich geschefft. Als Nemlich. Jerg miller",
+      "text_clean": "Ettlich geschefft. Als Nemlich. Jerg miller",
+      "inline_tags": {},
+      "region": "det_00001",
+      "region_line_order": 4
+    }
+  ],
+  "document": [
+    "RSA I 811 Zechzettel 2 1584.html",
+    "00.10.1584 Miller___179"
+  ],
+  "reverse": {
+    "text": [
+      "[Auf der Rückseite:]",
+      "+ 1584 +",
+      "Georg Múller v<em>ergonst</em>",
+      "pferssen",
+      "adj october"
+    ],
+    "text_clean": [
+      "[Auf der Rückseite:]",
+      "+ 1584 +",
+      "Georg Múller vergonst",
+      "pferssen",
+      "adj october"
+    ],
+    "inline_tags": [
+      {},
+      {},
+      {
+        "em": [
+          [
+            14,
+            21
+          ]
+        ]
+      },
+      {},
+      {}
+    ]
+  }
+}

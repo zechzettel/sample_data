@@ -1,0 +1,199 @@
+{
+  "image": {
+    "filename": "RSA_I_812_Zechzettel_2_1586-B_098-106_crop_7.png",
+    "width": 2120,
+    "height": 834
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        270.9999084472656,
+        432,
+        1044.9998779296875,
+        431,
+        1045.2259521484375,
+        606.0009765625,
+        271.2259826660156,
+        607.0009765625
+      ],
+      "text": "Zue Gegging<em>en</em> gewest /",
+      "text_clean": "Zue Geggingen gewest /",
+      "inline_tags": {
+        "em": [
+          [
+            11,
+            13
+          ]
+        ]
+      },
+      "region": "det_00007",
+      "region_line_order": 3
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        1428,
+        519.0000610351562,
+        2061,
+        528.0000610351562,
+        2058.767578125,
+        685.0109252929688,
+        1425.767578125,
+        676.0109252929688
+      ],
+      "text": "Erlauptnus gnom<em>en</em>",
+      "text_clean": "Erlauptnus gnomen",
+      "inline_tags": {
+        "em": [
+          [
+            15,
+            17
+          ]
+        ]
+      },
+      "region": "det_00008",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        302.9998779296875,
+        242,
+        1500.770751953125,
+        218.98516845703125,
+        1503,
+        335,
+        305.2291259765625,
+        358.01483154296875
+      ],
+      "text": "Bin Jch wolffgang Bur schenstainer",
+      "text_clean": "Bin Jch wolffgang Bur schenstainer",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        1635.763916015625,
+        623.9986572265625,
+        1979,
+        626,
+        1978.236083984375,
+        757.0013427734375,
+        1635,
+        755
+      ],
+      "text": "M. Mair",
+      "text_clean": "M. Mair",
+      "inline_tags": {},
+      "region": "det_00008",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00005",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        308,
+        341,
+        1517,
+        318,
+        1519.397216796875,
+        444.011474609375,
+        310.397216796875,
+        467.011474609375
+      ],
+      "text": "Nottarius, vnd Mang Heckl der Jung",
+      "text_clean": "Nottarius, vnd Mang Heckl der Jung",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 2
+    },
+    {
+      "id": "det_00006",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        287.0384521484375,
+        114.99976348876953,
+        1543.038330078125,
+        106.999755859375,
+        1544.0001220703125,
+        258,
+        288.000244140625,
+        266
+      ],
+      "text": "Anno Domini 1586, den 27 Januarj",
+      "text_clean": "Anno Domini 1586, den 27 Januarj",
+      "inline_tags": {},
+      "region": "det_00007",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00007",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        250.2174072265625,
+        106.00542449951172,
+        1550.000244140625,
+        97,
+        1553.7830810546875,
+        642.9945678710938,
+        254.000244140625,
+        652
+      ],
+      "notes": "[Professionelle Schönschrift:]",
+      "lines": [
+        "det_00006",
+        "det_00003",
+        "det_00005",
+        "det_00001"
+      ],
+      "taxonomy": [
+        "calligraphic",
+        "professional"
+      ]
+    },
+    {
+      "id": "det_00008",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        1417.040771484375,
+        506.50677490234375,
+        2069.080078125,
+        517.0661010742188,
+        2065,
+        769.0000610351562,
+        1412.960693359375,
+        758.4407348632812
+      ],
+      "notes": "[Michel Mairs Hand:]",
+      "lines": [
+        "det_00002",
+        "det_00004"
+      ],
+      "taxonomy": []
+    }
+  ],
+  "document": [
+    "RSA I 812 Zechzettel 2 1586.html",
+    "27.01.1586 Burschenstainer___22"
+  ],
+  "reverse": {
+    "text": [],
+    "text_clean": [],
+    "inline_tags": []
+  }
+}

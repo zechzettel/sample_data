@@ -1,0 +1,354 @@
+{
+  "image": {
+    "filename": "RSA_I_812_Zechzettel_2_1586-B_107-117_crop_4.png",
+    "width": 1333,
+    "height": 2069
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        58.17724609375,
+        119.01136779785156,
+        1290,
+        102,
+        1291.82275390625,
+        233.98863220214844,
+        60,
+        251
+      ],
+      "text": "auff den 26 ttag Janoary <del>/ / /</del>",
+      "text_clean": "auff den 26 ttag Janoary / / /",
+      "inline_tags": {
+        "del": [
+          [
+            25,
+            30
+          ]
+        ]
+      },
+      "region": "det_00018",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        26.4747314453125,
+        666.02197265625,
+        1270,
+        614,
+        1276.5252685546875,
+        769.97802734375,
+        33,
+        822
+      ],
+      "text": "Casparr schmid Sailler / vnd",
+      "text_clean": "Casparr schmid Sailler / vnd",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 6
+    },
+    {
+      "id": "det_00005",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        42.0926513671875,
+        336.01983642578125,
+        1278,
+        309,
+        1280.9072265625,
+        441.98016357421875,
+        44.9998779296875,
+        469
+      ],
+      "text": "michel mairr / Burgerrmaisterr",
+      "text_clean": "michel mairr / Burgerrmaisterr",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 3
+    },
+    {
+      "id": "det_00006",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        41.4508056640625,
+        453.01531982421875,
+        1268.0001220703125,
+        419.00006103515625,
+        1271.5494384765625,
+        546.9848022460938,
+        45.0001220703125,
+        581.0000610351562
+      ],
+      "text": "erbetten 7 vmb vergunst gen / /",
+      "text_clean": "erbetten 7 vmb vergunst gen / /",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 4
+    },
+    {
+      "id": "det_00007",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        490,
+        1342,
+        879,
+        1342,
+        879,
+        1474,
+        490,
+        1474
+      ],
+      "text": "bewilliget",
+      "text_clean": "bewilliget",
+      "inline_tags": {},
+      "region": "det_00019",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00008",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        47.0001220703125,
+        909.0001220703125,
+        1222,
+        842.0001220703125,
+        1230.9525146484375,
+        999.0028076171875,
+        55.95263671875,
+        1066.0028076171875
+      ],
+      "text": "garrgen huchkerr vnd sein / /",
+      "text_clean": "garrgen huchkerr vnd sein / /",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 8
+    },
+    {
+      "id": "det_00009",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        40,
+        235,
+        1265.37841796875,
+        197.98858642578125,
+        1270,
+        351,
+        44.62158203125,
+        388.01141357421875
+      ],
+      "text": "hab Jch den / ernffesten / heren / /",
+      "text_clean": "hab Jch den / ernffesten / heren / /",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 2
+    },
+    {
+      "id": "det_00010",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        38.844970703125,
+        546.97509765625,
+        1192.8450927734375,
+        512.97509765625,
+        1197.0001220703125,
+        654,
+        43,
+        688
+      ],
+      "text": "oberr hausen / mitt namen /",
+      "text_clean": "oberr hausen / mitt namen /",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 5
+    },
+    {
+      "id": "det_00013",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        417,
+        18.00000762939453,
+        1125,
+        14,
+        1125.64404296875,
+        128.00201416015625,
+        417.64404296875,
+        132.00201416015625
+      ],
+      "text": "adj 1586 Jars /",
+      "text_clean": "adj 1586 Jars /",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00014",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        861.5753173828125,
+        1529.005615234375,
+        1247.5753173828125,
+        1524.005615234375,
+        1249.0001220703125,
+        1634.000244140625,
+        863.0001220703125,
+        1639.000244140625
+      ],
+      "text": "Michel mair",
+      "text_clean": "Michel mair",
+      "inline_tags": {},
+      "region": "det_00019",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00015",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        30,
+        1014.0000610351562,
+        1324,
+        961,
+        1330.51318359375,
+        1120.02001953125,
+        36.51318359375,
+        1173.02001953125
+      ],
+      "text": "hausfrau / vnd hans feilgauff",
+      "text_clean": "hausfrau / vnd hans feilgauff",
+      "inline_tags": {},
+      "region": "det_00018",
+      "region_line_order": 9
+    },
+    {
+      "id": "det_00016",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        40.94183349609375,
+        1132.96875,
+        1302.942138671875,
+        1090.96875,
+        1309.000244140625,
+        1273,
+        46.99993896484375,
+        1315
+      ],
+      "text": "schneiderr <del>/ / / / / /</del>",
+      "text_clean": "schneiderr / / / / / /",
+      "inline_tags": {
+        "del": [
+          [
+            11,
+            22
+          ]
+        ]
+      },
+      "region": "det_00018",
+      "region_line_order": 10
+    },
+    {
+      "id": "det_00017",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        43.9515380859375,
+        783.0018310546875,
+        1282,
+        735,
+        1288.04833984375,
+        890.9981689453125,
+        49.9998779296875,
+        939
+      ],
+      "text": "sein hausfrau / endris <del>/ / /</del>",
+      "text_clean": "sein hausfrau / endris / / /",
+      "inline_tags": {
+        "del": [
+          [
+            23,
+            28
+          ]
+        ]
+      },
+      "region": "det_00018",
+      "region_line_order": 7
+    },
+    {
+      "id": "det_00018",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        32,
+        8,
+        1325.999755859375,
+        8,
+        1325.999755859375,
+        1326.999755859375,
+        32,
+        1326.999755859375
+      ],
+      "notes": "[Große, langsame, etwas ungelenke Hand; eigenhändig?:]",
+      "lines": [
+        "det_00013",
+        "det_00001",
+        "det_00009",
+        "det_00005",
+        "det_00006",
+        "det_00010",
+        "det_00003",
+        "det_00017",
+        "det_00008",
+        "det_00015",
+        "det_00016"
+      ],
+      "taxonomy": [
+        "large",
+        "slow-labored",
+        "untrained"
+      ]
+    },
+    {
+      "id": "det_00019",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        484,
+        1333.9998779296875,
+        1255.9998779296875,
+        1333.9998779296875,
+        1255.9998779296875,
+        1640.9998779296875,
+        484,
+        1640.9998779296875
+      ],
+      "notes": "[Michel Mairs Hand:]",
+      "lines": [
+        "det_00007",
+        "det_00014"
+      ],
+      "taxonomy": []
+    }
+  ],
+  "document": [
+    "RSA I 812 Zechzettel 2 1586.html",
+    "26.01.1586 Schmid___21"
+  ],
+  "reverse": {
+    "text": [],
+    "text_clean": [],
+    "inline_tags": []
+  }
+}

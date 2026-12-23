@@ -1,0 +1,224 @@
+{
+  "image": {
+    "filename": "RSA_I_812_Zechzettel_2_1586-B_077-086_crop_4.png",
+    "width": 2528,
+    "height": 987
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        1303.5257568359375,
+        589.022216796875,
+        1710.0001220703125,
+        570,
+        1715.4744873046875,
+        686.977783203125,
+        1309.0001220703125,
+        706
+      ],
+      "text": "vergunth",
+      "text_clean": "vergunth",
+      "inline_tags": {},
+      "region": "det_00013",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        240.69151306152344,
+        606.0103759765625,
+        746.0000610351562,
+        589,
+        750.30859375,
+        716.9896240234375,
+        245.0000457763672,
+        734
+      ],
+      "text": "dauit kimerly",
+      "text_clean": "dauit kimerly",
+      "inline_tags": {},
+      "region": "det_00009",
+      "region_line_order": 4
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        228.21630859375,
+        510.03411865234375,
+        2275.000244140625,
+        421,
+        2280.7841796875,
+        553.9658813476562,
+        234.000244140625,
+        643
+      ],
+      "text": "vnnd sara mengin katerina gesingerin vrly mair / Gastell wolff",
+      "text_clean": "vnnd sara mengin katerina gesingerin vrly mair / Gastell wolff",
+      "inline_tags": {},
+      "region": "det_00009",
+      "region_line_order": 3
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        197.12847900390625,
+        300.04376220703125,
+        2191.000244140625,
+        200,
+        2197.8720703125,
+        336.95623779296875,
+        204.00030517578125,
+        437
+      ],
+      "text": "vergundt sennd worden Jn ober hausen ain abent drunckh zu thon",
+      "text_clean": "vergundt sennd worden Jn ober hausen ain abent drunckh zu thon",
+      "inline_tags": {},
+      "region": "det_00009",
+      "region_line_order": 1
+    },
+    {
+      "id": "det_00006",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        221.970458984375,
+        401.001220703125,
+        2308,
+        315,
+        2313.02978515625,
+        436.998779296875,
+        227.000244140625,
+        523
+      ],
+      "text": "nemlich mein hausfrauw mit sampt irer mueter abalonia kimerlery",
+      "text_clean": "nemlich mein hausfrauw mit sampt irer mueter abalonia kimerlery",
+      "inline_tags": {},
+      "region": "det_00009",
+      "region_line_order": 2
+    },
+    {
+      "id": "det_00008",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        122.460205078125,
+        156.9831085205078,
+        2218.460205078125,
+        79.98312377929688,
+        2225,
+        258,
+        129,
+        335
+      ],
+      "text": "Vollgen die Jenngigen so mir Thobiass Miller auff denn 13 hornung",
+      "text_clean": "Vollgen die Jenngigen so mir Thobiass Miller auff denn 13 hornung",
+      "inline_tags": {},
+      "region": "det_00009",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00009",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        105.996337890625,
+        151.00013732910156,
+        2302,
+        63,
+        2326.003662109375,
+        661.9998168945312,
+        130,
+        749.9999389648438
+      ],
+      "notes": "[Notarartige Hand:]",
+      "lines": [
+        "det_00008",
+        "det_00004",
+        "det_00006",
+        "det_00003",
+        "det_00002"
+      ],
+      "taxonomy": [
+        "notarial"
+      ]
+    },
+    {
+      "id": "det_00012",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        864.688720703125,
+        626.0194091796875,
+        1089,
+        612,
+        1093.311279296875,
+        680.9805908203125,
+        869,
+        695
+      ],
+      "text": "1586",
+      "text_clean": "1586",
+      "inline_tags": {},
+      "region": "det_00014",
+      "region_line_order": 0
+    },
+    {
+      "id": "det_00013",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        1299.9998779296875,
+        582,
+        1711.9998779296875,
+        564,
+        1717.5909423828125,
+        691.97412109375,
+        1305.5909423828125,
+        709.97412109375
+      ],
+      "notes": "[Michel Mairs Hand:]",
+      "lines": [
+        "det_00001"
+      ],
+      "taxonomy": []
+    },
+    {
+      "id": "det_00014",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        856.410400390625,
+        616.0325927734375,
+        1091.410400390625,
+        603.0325927734375,
+        1096.0001220703125,
+        686,
+        861.0001220703125,
+        699
+      ],
+      "notes": "[Michel Mairs Hand:]",
+      "lines": [
+        "det_00012"
+      ],
+      "taxonomy": []
+    }
+  ],
+  "document": [
+    "RSA I 812 Zechzettel 2 1586.html",
+    "13.02.1586 Miller___39"
+  ],
+  "reverse": {
+    "text": [],
+    "text_clean": [],
+    "inline_tags": []
+  }
+}

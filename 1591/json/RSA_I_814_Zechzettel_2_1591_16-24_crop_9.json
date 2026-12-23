@@ -1,0 +1,251 @@
+{
+  "image": {
+    "filename": "RSA_I_814_Zechzettel_2_1591_16-24_crop_9.png",
+    "width": 2295,
+    "height": 1261
+  },
+  "detections": [
+    {
+      "id": "det_00001",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        410.467041015625,
+        114.94515991210938,
+        2075.000244140625,
+        150.99996948242188,
+        2071.533203125,
+        311.05487060546875,
+        407.0000915527344,
+        275.00006103515625
+      ],
+      "text": "Adj .18<sup><em>ten</em></sup>. Marty. A<sup>o</sup> <em>&c.</em> 90<sup><em>ten</em></sup>. Jst Herman Vischer, mit gonnstiger",
+      "text_clean": "Adj .18ten. Marty. Ao &c. 90ten. Jst Herman Vischer, mit gonnstiger",
+      "inline_tags": {
+        "em": [
+          [
+            7,
+            10
+          ],
+          [
+            22,
+            25
+          ],
+          [
+            28,
+            31
+          ]
+        ],
+        "sup": [
+          [
+            7,
+            10
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            28,
+            31
+          ]
+        ]
+      },
+      "region": "det_00006",
+      "region_line_order": 0,
+      "named_entities": {
+        "DATE": [
+          [
+            4,
+            32
+          ]
+        ],
+        "PER": [
+          [
+            37,
+            51
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00002",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        422.191162109375,
+        254.79693603515625,
+        2125.19091796875,
+        281.796875,
+        2122.999755859375,
+        419.99993896484375,
+        420.0000305175781,
+        393
+      ],
+      "text": "Bewilligung, Des Ernuessten Herrn Burgermaister",
+      "text_clean": "Bewilligung, Des Ernuessten Herrn Burgermaister",
+      "inline_tags": {},
+      "region": "det_00006",
+      "region_line_order": 1,
+      "named_entities": {}
+    },
+    {
+      "id": "det_00003",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        445.000244140625,
+        368.99993896484375,
+        2235.4755859375,
+        388.00506591796875,
+        2234,
+        527.0000610351562,
+        443.524658203125,
+        507.99493408203125
+      ],
+      "text": "Mairs <em>&c</em> zu Gerßhouen gewesen, sambt seinem weib,",
+      "text_clean": "Mairs &c zu Gerßhouen gewesen, sambt seinem weib,",
+      "inline_tags": {
+        "em": [
+          [
+            6,
+            8
+          ]
+        ]
+      },
+      "region": "det_00006",
+      "region_line_order": 2,
+      "named_entities": {
+        "PER": [
+          [
+            0,
+            5
+          ]
+        ],
+        "LOC": [
+          [
+            12,
+            21
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00004",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        406.46533203125,
+        462.96600341796875,
+        2074,
+        499.99993896484375,
+        2070.53466796875,
+        656.0339965820312,
+        403,
+        619.0000610351562
+      ],
+      "text": "Vnnd Hanns Reffert, sein Hausfraw, Auch Vlrich.",
+      "text_clean": "Vnnd Hanns Reffert, sein Hausfraw, Auch Vlrich.",
+      "inline_tags": {},
+      "region": "det_00006",
+      "region_line_order": 3,
+      "named_entities": {
+        "PER": [
+          [
+            5,
+            18
+          ],
+          [
+            40,
+            47
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00005",
+      "class_id": 1,
+      "class_name": "line",
+      "polygon": [
+        405.83349609375,
+        588.6210327148438,
+        1012,
+        601.9999389648438,
+        1009.16650390625,
+        730.3788452148438,
+        403,
+        716.9999389648438
+      ],
+      "text": "Stainbrunner :/:",
+      "text_clean": "Stainbrunner :/:",
+      "inline_tags": {},
+      "region": "det_00006",
+      "region_line_order": 4,
+      "named_entities": {
+        "PER": [
+          [
+            0,
+            12
+          ]
+        ]
+      }
+    },
+    {
+      "id": "det_00006",
+      "class_id": 0,
+      "class_name": "region",
+      "polygon": [
+        370,
+        84,
+        2247.00146484375,
+        116.929931640625,
+        2234.98388671875,
+        801.9295654296875,
+        357.98248291015625,
+        768.9996337890625
+      ],
+      "notes": "[Professionelle, rechtsgeneite Schönschrift:]",
+      "lines": [
+        "det_00001",
+        "det_00002",
+        "det_00003",
+        "det_00004",
+        "det_00005"
+      ],
+      "taxonomy": [
+        "calligraphic",
+        "professional",
+        "slanted"
+      ]
+    }
+  ],
+  "document": [
+    "RSA I 814 Zechzettel 2 1591.html",
+    "18.03.1591 Vischer___35"
+  ],
+  "reverse": {
+    "text": [
+      "[Auf der Rückseite:]",
+      "Gerschhoffen"
+    ],
+    "text_clean": [
+      "[Auf der Rückseite:]",
+      "Gerschhoffen"
+    ],
+    "inline_tags": [
+      {},
+      {}
+    ],
+    "named_entities": [
+      {},
+      {
+        "LOC": [
+          [
+            0,
+            12
+          ]
+        ]
+      }
+    ]
+  }
+}
